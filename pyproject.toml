@@ -1,0 +1,20 @@
+[project]
+name = "testAPI"
+version = "0.0.1"
+description = "my tets API"
+authors = [{name = "Andrea Boghi", email="a.boghi@computationalscience.co.uk"}]
+maintainers = [{name = "Andrea Boghi", email="a.boghi@computationalscience.co.uk"}]
+license = {dile = "LICENSE.md"}
+readme = README.md
+requires-python = ">=3.9"
+dependencies = ["datetime","pandas","requests"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.package-data]
+mypkg = ["*.json","*.csv","*.xlsx"]
+
+[project.urls]
+Repository = "https://github.com/AndreaBoghi/testAPI"
