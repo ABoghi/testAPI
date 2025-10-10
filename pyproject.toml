@@ -4,9 +4,9 @@ version = "0.0.1"
 description = "my tets API"
 authors = [{name = "Andrea Boghi", email="a.boghi@computationalscience.co.uk"}]
 maintainers = [{name = "Andrea Boghi", email="a.boghi@computationalscience.co.uk"}]
-license = {dile = "LICENSE.md"}
-readme = README.md
-requires-python = ">=3.9"
+license = {file = "LICENSE.md"}
+readme = "README.md"
+requires-python = ">=3.7"
 dependencies = ["datetime","pandas","requests"]
 
 [build-system]
