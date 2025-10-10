@@ -1,7 +1,7 @@
 [project]
-name = "testAPI"
+name = "sampleAPI"
 version = "0.0.1"
-description = "my tets API"
+description = "my sampleAPI"
 authors = [{name = "Andrea Boghi", email="a.boghi@computationalscience.co.uk"}]
 maintainers = [{name = "Andrea Boghi", email="a.boghi@computationalscience.co.uk"}]
 license = {file = "LICENSE.md"}
